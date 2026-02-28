@@ -14,3 +14,6 @@ const darkMode = () => {
 
 
 btn.addEventListener('click' , darkMode)
+
+
+console.log("Working clean");
